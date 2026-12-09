@@ -1,5 +1,5 @@
 # Immaculate Conceptione Beatæ Mariæ Virginis
-- 원죄 없이 잉태되신 마리아 기념일
+- 한국 교회의 수호자, 원죄 없이 잉태되신 복되신 동정 마리아 대축일 
 
 
 ```
