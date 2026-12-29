@@ -23,17 +23,17 @@
 
 ## Infra Octavam Nativitatis Domini
 
-- 26 De II die infra octavam Nativitatis  
+- 26 de II die infra octavam Nativitatis  
 	- Sancti [Stephani](./sanctorum/1226.md), protomartyris  
-- 27 De III die infra octavam Nativitatis  
+- 27 de III die infra octavam Nativitatis  
 	- Sancti [Ioannis](./sanctorum/1227.md), apostoli et evangelistæ  
-- 28 De IV die infra octavam Nativitatis  
+- 28 de IV die infra octavam Nativitatis  
 	- [Sanctorum Innocentium](./nativitatis/innocentium.md), martyrum  
-- 29 De [V die infra octavam](./nativitatis/nat.md#5) Nativitatis
-- 30 De [VI die infra octavam](./nativitatis/nat.md#6) Nativitatis
-- 31 De [VII die infra octavam](./nativitatis/nat.md#7.md) Nativitatis  
-- Dominica II post Nativitatem (성탄 팔일 축제 내 주일)  
-	- [Sanctæ Familiæ](./nativitatis/familia.md) Iesu, Mariæ et Ioseph  
+- 29 de [V die infra octavam](./nativitatis/nat.md#5) Nativitatis
+- 30 de [VI die infra octavam](./nativitatis/nat.md#6) Nativitatis
+  - Dominica II post Nativitatem (성탄 팔일 축제 내 주일)  
+    - [Sanctæ Familiæ](./nativitatis/familia.md) Iesu, Mariæ et Ioseph  
+- 31 de [VII die infra octavam](./nativitatis/nat.md#7.md) Nativitatis  
 - [Sanctæ Dei Genitricis Mariæ](./mariae/genetrice.md) (천주의 성모 마리아 대축일)  
 
 ----
